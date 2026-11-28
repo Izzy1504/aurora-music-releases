@@ -41,6 +41,100 @@
 
 ---
 
+## Ảnh giao diện
+
+Khám phá Aurora Music trên màn hình máy tính và điện thoại với giao diện tối/sáng, bảng xếp hạng, nghe cùng nhau và Wrap-Up 3D.
+
+### Desktop / Web
+
+**Trang chủ · Giao diện tối**
+
+![Trang chủ Aurora Music trên desktop với giao diện tối](./docs/screenshots/desktop/01-web-home-dark.png)
+
+<details>
+<summary>Xem thêm ảnh desktop: bảng xếp hạng, nghe cùng nhau, tùy chỉnh và Wrap-Up 3D</summary>
+
+**Bảng xếp hạng**
+
+![Bảng xếp hạng Top 100 Việt Nam trên desktop](./docs/screenshots/desktop/02-web-charts.png)
+
+**Nghe cùng nhau**
+
+![Tạo phòng và nghe nhạc cùng nhau trên desktop](./docs/screenshots/desktop/03-web-listen-together.png)
+
+**Cài đặt giao diện · Chế độ tối**
+
+![Tùy chỉnh giao diện Liquid Glass tối trên desktop](./docs/screenshots/desktop/04-web-appearance-dark.png)
+
+**Cài đặt giao diện · Chế độ sáng**
+
+![Tùy chỉnh giao diện Liquid Glass sáng trên desktop](./docs/screenshots/desktop/05-web-appearance-light.png)
+
+**Trang chủ · Giao diện sáng**
+
+![Trang chủ Aurora Music trên desktop với giao diện sáng](./docs/screenshots/desktop/06-web-home-light.png)
+
+**Tài khoản & Đồng bộ đa nền tảng**
+
+![Cài đặt tài khoản và đồng bộ đa nền tảng trên desktop](./docs/screenshots/desktop/07-web-profile-sync.png)
+
+**Wrap-Up 3D**
+
+![Màn hình mở đầu Wrap-Up 3D trên desktop](./docs/screenshots/desktop/08-web-wrapup-3d.png)
+
+**Thẻ tổng kết âm nhạc**
+
+![Thẻ tổng kết âm nhạc cá nhân Wrap-Up 3D trên desktop](./docs/screenshots/desktop/09-web-wrapup-3d-card.png)
+
+</details>
+
+### Mobile
+
+<table>
+  <tr>
+    <th>Trang chủ · Tối</th>
+    <th>Bảng xếp hạng</th>
+    <th>Nghe cùng nhau</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/mobile/01-mobile-home-dark.png" alt="Trang chủ Aurora Music trên điện thoại với giao diện tối" width="240" /></td>
+    <td><img src="./docs/screenshots/mobile/02-mobile-charts.png" alt="Bảng xếp hạng Top 100 Việt Nam trên điện thoại" width="240" /></td>
+    <td><img src="./docs/screenshots/mobile/03-mobile-listen-together.png" alt="Tạo phòng nghe nhạc cùng nhau trên điện thoại" width="240" /></td>
+  </tr>
+</table>
+
+<details>
+<summary>Xem thêm ảnh mobile: giao diện tối/sáng, đồng bộ và Wrap-Up 3D</summary>
+
+<table>
+  <tr>
+    <th>Cài đặt · Tối</th>
+    <th>Cài đặt · Sáng</th>
+    <th>Trang chủ · Sáng</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/mobile/04-mobile-appearance-dark.png" alt="Tùy chỉnh giao diện Liquid Glass tối trên điện thoại" width="240" /></td>
+    <td><img src="./docs/screenshots/mobile/05-mobile-appearance-light.png" alt="Tùy chỉnh giao diện Liquid Glass sáng trên điện thoại" width="240" /></td>
+    <td><img src="./docs/screenshots/mobile/06-mobile-home-light.png" alt="Trang chủ Aurora Music trên điện thoại với giao diện sáng" width="240" /></td>
+  </tr>
+  <tr>
+    <th>Tài khoản & Đồng bộ</th>
+    <th>Wrap-Up 3D</th>
+    <th>Thẻ tổng kết</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/mobile/07-mobile-profile-sync.png" alt="Cài đặt tài khoản và đồng bộ đa nền tảng trên điện thoại" width="240" /></td>
+    <td><img src="./docs/screenshots/mobile/08-mobile-wrapup-3d.png" alt="Màn hình mở đầu Wrap-Up 3D trên điện thoại" width="240" /></td>
+    <td><img src="./docs/screenshots/mobile/09-mobile-wrapup-3d-card.png" alt="Thẻ tổng kết âm nhạc cá nhân Wrap-Up 3D trên điện thoại" width="240" /></td>
+  </tr>
+</table>
+
+</details>
+
+> Email tài khoản trong ảnh đã được che để bảo vệ thông tin cá nhân.
+
+---
+
 ## Hướng dẫn cài đặt nhanh
 
 ### Android
