@@ -1,0 +1,11 @@
+{
+  "version": "9.8.262",
+  "buildTime": "2026-12-05T19:53:35.085Z",
+  "minNativeVersion": 13,
+  "latestNativeVersion": 20,
+  "bundleUrl": "https://izzy1504.github.io/aurora-music-releases/ota/bundle.zip",
+  "sha256": "89d05695d35a4a08bbbb2dad4576f0a538a989ee7150a38cd192f38e2e6bfd1a",
+  "sizeBytes": 4460605,
+  "apkUrl": "https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk",
+  "notes": "chore(build): add PowerShell fallback for OTA bundle "
+}
