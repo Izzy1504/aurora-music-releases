@@ -1,0 +1,11 @@
+{
+  "version": "9.9.290",
+  "buildTime": "2026-12-12T15:23:27.876Z",
+  "minNativeVersion": 13,
+  "latestNativeVersion": 20,
+  "bundleUrl": "https://izzy1504.github.io/aurora-music-releases/ota/bundle.zip",
+  "sha256": "48abddea1eb2c664d32fd9f1be71ae23eb58aaa9f0af4ad31593badb58e90bc4",
+  "sizeBytes": 4533778,
+  "apkUrl": "https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk",
+  "notes": "feat(audio): place sleep timer pill on player bar and add clock-time picker "
+}
