@@ -1,0 +1,11 @@
+{
+  "version": "9.9.302",
+  "buildTime": "2026-12-17T22:34:12.668Z",
+  "minNativeVersion": 13,
+  "latestNativeVersion": 20,
+  "bundleUrl": "https://izzy1504.github.io/aurora-music-releases/ota/bundle.zip",
+  "sha256": "c4ae4b7a524de34d1fc33715a96881222411168d71fef89363a63fc3cf690348",
+  "sizeBytes": 4585986,
+  "apkUrl": "https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk",
+  "notes": "feat(theme): add seasonal Christmas theme control and frost overlay "
+}
