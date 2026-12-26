@@ -1,0 +1,11 @@
+{
+  "version": "9.9.326",
+  "buildTime": "2026-12-26T09:29:15.876Z",
+  "minNativeVersion": 13,
+  "latestNativeVersion": 20,
+  "bundleUrl": "https://izzy1504.github.io/aurora-music-releases/ota/bundle.zip",
+  "sha256": "2bb2787ffc2a39faef1549cdeea717d25175caec12fdca5671420c891ea4ee1b",
+  "sizeBytes": 4983574,
+  "apkUrl": "https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk",
+  "notes": "feat(pwa): enhance PWA manifest, iOS detection, and AI frost transition effects "
+}

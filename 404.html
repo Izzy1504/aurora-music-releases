@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="dark" data-theme="dark" data-theme-preference="system" data-accent="steel" data-glass="liquid" data-ambient="off">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var html = document.documentElement;
+          html.dataset.theme = isDark ? 'dark' : 'light';
+          html.classList.toggle('dark', isDark);
+          html.classList.toggle('light', !isDark);
+          var ua = navigator.userAgent || '';
+          var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1);
+          var isMac = !isIOS && (/Macintosh|Mac OS X/i.test(ua) || /Mac/i.test(navigator.platform || ''));
+          if (isIOS || isMac) html.dataset.apple = 'true';
+          if (isIOS) html.dataset.ios = 'true';
+          if (isMac) html.dataset.macos = 'true';
+          if (
+            (window.matchMedia && (window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: window-controls-overlay)').matches)) ||
+            navigator.standalone === true
+          ) {
+            html.dataset.pwa = 'standalone';
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/favicon.png?v=6" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
+    <link rel="apple-touch-icon" sizes="167x167" href="/apple-touch-icon-167.png?v=6" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152.png?v=6" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120.png?v=6" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="format-detection" content="telephone=no, date=no, email=no, address=no" />
+    <meta name="theme-color" content="#07090e" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#07090e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Aurora" />
+    <meta name="description" content="Music streaming web application with YouTube Music search, audio playback, synced lyrics, recommendations, and offline library." />
+    <meta property="og:title" content="Aurora — Tech Music" />
+    <meta property="og:description" content="Music streaming web application with YouTube Music search, audio playback, synced lyrics, recommendations, and offline library." />
+    <meta property="og:image" content="/icon-512.png?v=6" />
+    <title>Aurora — Tech Music</title>
+    <script type="module" crossorigin src="/assets/index-1ggGnWm2.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-BR-K5UYj.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-capacitor-DVmJZfuF.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-icons-CdVXQhFq.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-dexie-__ByzK4s.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-misc-CBv8xxVs.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-supabase-Czzh3cfM.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CbnnvXbN.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
