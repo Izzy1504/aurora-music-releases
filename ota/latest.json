@@ -1,0 +1,11 @@
+{
+  "version": "9.9.348",
+  "buildTime": "2027-01-02T09:25:06.861Z",
+  "minNativeVersion": 13,
+  "latestNativeVersion": 20,
+  "bundleUrl": "https://izzy1504.github.io/aurora-music-releases/ota/bundle.zip?v=9.9.348&h=2620047b5603",
+  "sha256": "2620047b5603b3091860d44b1d2358971e765c6e38ab3d182abf00f2b21d5862",
+  "sizeBytes": 5879333,
+  "apkUrl": "https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk",
+  "notes": "chore: update application icons "
+}

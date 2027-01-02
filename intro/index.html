@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora Music – Trình phát nhạc Liquid Glass &amp; Wrap-Up 3D</title>
+  <meta
+    name="description"
+    content="Trải nghiệm Aurora Music đa nền tảng: giao diện Liquid Glass tối ưu 60–120Hz, tổng kết âm nhạc Wrap-Up 3D hạt cát cực quang, nghe cùng nhau và tải APK Android."
+  />
+  <meta name="theme-color" content="#070d1a" />
+  <link rel="canonical" href="https://izzy1504.github.io/aurora-music-releases/intro/" />
+  <link rel="icon" type="image/png" href="./assets/aurora-logo.png" />
+  <link rel="apple-touch-icon" href="./assets/aurora-logo.png" />
+
+  <!-- OpenGraph Social Share Card (Facebook, Messenger, Zalo, LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Aurora Music" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:url" content="https://izzy1504.github.io/aurora-music-releases/intro/" />
+  <meta property="og:title" content="Aurora Music – Trình phát nhạc Liquid Glass &amp; Wrap-Up 3D" />
+  <meta
+    property="og:description"
+    content="Nghe nhạc mượt mà trên Android, Windows PC và Web/iOS PWA với giao diện Sương Giáng Liquid Glass, phòng Nghe cùng nhau và Aurora Wrap-Up 3D."
+  />
+  <meta property="og:image" content="https://izzy1504.github.io/aurora-music-releases/intro/assets/aurora-logo.png" />
+  <meta property="og:image:alt" content="Biểu tượng ứng dụng Aurora Music" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aurora Music – Trình phát nhạc Liquid Glass &amp; Wrap-Up 3D" />
+  <meta
+    name="twitter:description"
+    content="Trình phát nhạc Hi-Fi đa nền tảng với giao diện Liquid Glass, nghe cùng nhau thời gian thực và tổng kết âm nhạc Wrap-Up 3D."
+  />
+  <meta name="twitter:image" content="https://izzy1504.github.io/aurora-music-releases/intro/assets/aurora-logo.png" />
+
+  <!-- Schema.org SoftwareApplication Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Aurora Music",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Android, Windows, iOS, Web",
+      "url": "https://izzy1504.github.io/aurora-music-releases/intro/",
+      "downloadUrl": "https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk",
+      "image": "https://izzy1504.github.io/aurora-music-releases/intro/assets/aurora-logo.png",
+      "description": "Trình phát nhạc đa nền tảng với giao diện Liquid Glass tối ưu 60-120Hz, tổng kết âm nhạc Wrap-Up 3D hiệu ứng hạt cát cực quang, nghe cùng nhau thời gian thực và lời bài hát Karaoke.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "VND"
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg: #070d1a;
+      --surface: #0e1628;
+      --surface-elevated: #131e36;
+      --border: rgba(226, 232, 240, 0.11);
+      --border-strong: rgba(186, 230, 253, 0.24);
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --secondary: #a78bfa;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 10px;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(900px 520px at 14% -8%, rgba(56, 189, 248, 0.16), transparent 62%),
+        radial-gradient(760px 460px at 88% 6%, rgba(167, 139, 250, 0.14), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      letter-spacing: 0.008em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Strict 3-zone Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 13, 26, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      height: 68px;
+    }
+
+    .brand-wordmark {
+      font-size: 1.125rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 4px 0;
+      border-bottom: 1px solid transparent;
+      transition: color 160ms ease, border-color 160ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      border-bottom-color: rgba(56, 189, 248, 0.65);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      background: var(--text);
+      color: #070d1a;
+      font-size: 0.875rem;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), opacity 160ms ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-size: 0.875rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 160ms ease, border-color 160ms ease, transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.11);
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #041020;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 72px 0 80px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-mark-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .hero-logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      object-fit: cover;
+      background: #ffffff;
+      padding: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      flex-shrink: 0;
+    }
+
+    .meta-line {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-title {
+      margin: 0 0 20px;
+      font-size: clamp(2.25rem, 4.3vw, 3.75rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+      max-width: 16ch;
+    }
+
+    .hero-desc {
+      margin: 0 0 32px;
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      max-width: 56ch;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hero-secondary-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      padding: 10px 4px;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+      transition: border-color 160ms ease, color 160ms ease;
+      white-space: nowrap;
+    }
+
+    .hero-secondary-link:hover {
+      color: #7dd3fc;
+      border-bottom-color: #7dd3fc;
+    }
+
+    .hero-metrics {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .metric-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .metric-label {
+      margin-top: 4px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Interactive Wrap-Up Aurora Dust Stage */
+    .stage-panel {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(19, 30, 54, 0.95), rgba(10, 16, 30, 0.98));
+      border: 1px solid var(--border);
+      padding: 24px;
+      overflow: hidden;
+      min-height: 456px;
+    }
+
+    .stage-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .stage-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .stage-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .wrapup-demo-wrap {
+      position: relative;
+      width: 100%;
+      flex: 1;
+      min-height: 310px;
+      border-radius: var(--radius-md);
+      background:
+        radial-gradient(360px 240px at 85% 15%, rgba(56, 189, 248, 0.24), transparent 70%),
+        radial-gradient(320px 240px at 15% 88%, rgba(167, 139, 250, 0.22), transparent 70%),
+        #091021;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+    }
+
+    .wrapup-demo-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 310px;
+    }
+
+    .stage-controls {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .stage-caption {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Architecture */
+    .section {
+      padding: 72px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 68ch;
+      margin-bottom: 40px;
+    }
+
+    .section-kicker {
+      font-size: 0.8125rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-size: clamp(1.65rem, 2.8vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+
+    .section-lead {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+    }
+
+    /* Asymmetric Bento Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .bento-span-2 {
+      grid-column: span 2;
+    }
+
+    .bento-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .bento-card p {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    .bento-meta {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Downloads Grid */
+    .download-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .download-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .download-card.featured {
+      background: linear-gradient(160deg, rgba(19, 32, 58, 0.96), rgba(14, 22, 40, 0.98));
+      border-color: var(--border-strong);
+    }
+
+    .download-platform {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .download-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .download-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .download-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .download-actions .btn-primary,
+    .download-actions .btn-secondary {
+      width: 100%;
+    }
+
+    /* Interactive Setup Guide (Segmented Control) */
+    .segmented-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .seg-btn {
+      min-height: 40px;
+      padding: 8px 18px;
+      border-radius: 9px;
+      border: 0;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .seg-btn[aria-selected='true'] {
+      background: var(--text);
+      color: #070d1a;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .step-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.85rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .step-item h4 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .step-item p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* Quiet Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 48px;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .bento-grid,
+      .download-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .bento-span-2 {
+        grid-column: span 1;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 44px 0 56px;
+      }
+
+      .section {
+        padding: 52px 0;
+      }
+
+      .hero-metrics {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .segmented-bar {
+        display: flex;
+        width: 100%;
+      }
+
+      .seg-btn {
+        flex: 1;
+        padding: 8px 10px;
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-wordmark">Aurora Music</a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#features">Tính năng</a>
+        <a href="#wrapup">Wrap-Up 3D</a>
+        <a href="#downloads">Tải xuống</a>
+        <a href="#install">Cài đặt</a>
+      </nav>
+
+      <a href="https://app.auramuis.io.vn" class="btn-primary">Mở Web App</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-mark-row">
+            <img
+              src="./assets/aurora-logo.png"
+              alt="Biểu tượng Aurora Music"
+              class="hero-logo"
+              width="56"
+              height="56"
+              referrerpolicy="no-referrer"
+            />
+            <div class="meta-line">
+              <span>Android APK</span>
+              <span aria-hidden="true">·</span>
+              <span>Windows PC</span>
+              <span aria-hidden="true">·</span>
+              <span>iOS PWA &amp; Web</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">Nghe nhạc mượt mà trong không gian cực quang.</h1>
+          <p class="hero-desc">
+            Aurora Music là trình phát nhạc đa nền tảng sở hữu giao diện Sương Giáng Liquid Glass,
+            phát nền chuẩn gốc Android, phòng Nghe cùng nhau theo thời gian thực và bộ thẻ tổng kết
+            Aurora Wrap-Up 3D có hiệu ứng hạt cát cực quang sắc nét.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk"
+              class="btn-primary btn-accent"
+            >
+              Tải Android APK mới nhất
+            </a>
+            <a href="https://app.auramuis.io.vn" class="hero-secondary-link">
+              Trải nghiệm ngay trên trình duyệt
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Thông số nổi bật">
+            <div>
+              <div class="metric-val">60–120Hz</div>
+              <div class="metric-label">Tự thích ứng tốc độ quét &amp; phần cứng</div>
+            </div>
+            <div>
+              <div class="metric-val">9 Thẻ 3D</div>
+              <div class="metric-label">Aurora Wrap-Up xuất PNG 1080p</div>
+            </div>
+            <div>
+              <div class="metric-val">4 Nền tảng</div>
+              <div class="metric-label">Đồng bộ liền mạch tài khoản &amp; thư viện</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Live Particle Disintegration Demo -->
+        <aside id="wrapup" class="stage-panel" aria-label="Minh họa Aurora Wrap-Up 3D">
+          <div class="stage-header">
+            <div>
+              <div class="stage-title">Aurora Wrap-Up 3D · Hạt cát cực quang</div>
+              <div class="stage-sub">Mô phỏng trực tiếp hiệu ứng chuyển thẻ bằng lưới hạt đường chéo</div>
+            </div>
+          </div>
+
+          <div class="wrapup-demo-wrap">
+            <canvas
+              id="auroraDemoCanvas"
+              class="wrapup-demo-canvas"
+              aria-label="Hiệu ứng tan biến hạt cát cực quang của thẻ Wrap-Up"
+            ></canvas>
+          </div>
+
+          <div class="stage-controls">
+            <span id="demoSlideStatus" class="stage-caption">Thẻ 1 / 3 · Tổng thời gian nghe</span>
+            <button id="triggerDisintegrateBtn" type="button" class="btn-secondary">
+              Chuyển thẻ hiệu ứng hạt cát
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CORE CAPABILITIES (ASYMMETRIC BENTO) -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Kiến trúc trải nghiệm</p>
+          <h2 class="section-title">Thiết kế tỉ mỉ cho cả âm thanh lẫn chuyển động.</h2>
+          <p class="section-lead">
+            Mọi lớp hiệu ứng, trình phát nền và cử chỉ điều khiển đều được tinh chỉnh riêng cho từng
+            dòng thiết bị từ máy tầm trung 60Hz đến màn hình 120Hz.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-2">
+            <div>
+              <h3>01. Liquid Glass Sương Giáng &amp; Động cơ tự thích ứng 60–120Hz</h3>
+              <p>
+                Tùy chỉnh trực tiếp độ mờ quang học, màu nhấn, hình nền động và bảo vệ độ tương phản chữ
+                trên mọi khung nền. Bộ đo tần số quét tự động điều tiết hiệu ứng lò xo và lớp kính để cuộn
+                trang mượt mà trên cả điện thoại Android tầm trung lẫn iOS PWA.
+              </p>
+            </div>
+            <div class="bento-meta">Tự nhận diện GPU · 60Hz / 90Hz / 120Hz · Chống rớt khung hình tự động</div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <h3>02. Aurora Wrap-Up 3D &amp; Chia sẻ Story</h3>
+              <p>
+                Tổng kết hành trình âm nhạc qua 9 thẻ 3D tương tác, chuyển cảnh bằng hạt cát cực quang
+                lấp lánh và chia sẻ thẳng lên Facebook hoặc Instagram Story / Bài viết ở độ phân giải 1080p.
+              </p>
+            </div>
+            <div class="bento-meta">Tỷ lệ 9:16 · 4:5 · 1:1 · Mở thẳng app Android</div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <h3>03. Nghe cùng nhau &amp; Lời Karaoke đồng bộ</h3>
+              <p>
+                Mở phòng công khai hoặc riêng tư để bạn bè cùng nghe một bản nhạc đồng bộ tới từng giây,
+                thêm bài vào hàng đợi chung và theo dõi lời bài hát Karaoke toàn màn hình.
+              </p>
+            </div>
+            <div class="bento-meta">Đồng bộ thời gian thực · Chat trong phòng · Lời bài hát LRC</div>
+          </article>
+
+          <article class="bento-card bento-span-2">
+            <div>
+              <h3>04. Phát nhạc nền chuẩn gốc Android, Bluetooth &amp; Nghe ngoại tuyến</h3>
+              <p>
+                Tích hợp dịch vụ MediaBrowserServiceCompat gốc giúp điều khiển dừng, phát, chuyển bài từ
+                màn hình khóa và cử chỉ tai nghe Bluetooth AVRCP / LE Audio phản hồi tức thì kể cả khi tắt
+                màn hình. Hỗ trợ tải bài hát về máy, bộ chỉnh âm Equalizer và cập nhật OTA tự động.
+              </p>
+            </div>
+            <div class="bento-meta">Khóa màn hình · Tai nghe Bluetooth · Equalizer · Cập nhật OTA &amp; APK tự động</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS SECTION -->
+    <section id="downloads" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Phân phối chính thức</p>
+          <h2 class="section-title">Chọn phiên bản phù hợp với thiết bị của bạn.</h2>
+          <p class="section-lead">
+            Tất cả bản cài đặt được đóng gói trực tiếp từ kho phát hành chính thức của Aurora Music và
+            đồng bộ cùng một tài khoản nghe nhạc.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card featured">
+            <div>
+              <div class="download-platform">Android 9+ · Cài đặt trực tiếp</div>
+              <h3>Android APK chính thức</h3>
+              <p>
+                Hỗ trợ phát nhạc nền chuẩn gốc, điều khiển tai nghe Bluetooth, chia sẻ Wrap-Up trực tiếp
+                sang Facebook / Instagram và tự động cập nhật giao diện qua OTA.
+              </p>
+            </div>
+            <div class="download-actions">
+              <a
+                href="https://github.com/Izzy1504/aurora-music-releases/releases/latest/download/aurora-music.apk"
+                class="btn-primary btn-accent"
+              >
+                Tải aurora-music.apk
+              </a>
+              <a
+                href="https://github.com/Izzy1504/aurora-music-releases/releases"
+                class="btn-secondary"
+              >
+                Xem lịch sử phiên bản
+              </a>
+            </div>
+          </article>
+
+          <article class="download-card">
+            <div>
+              <div class="download-platform">Windows 10 / 11 (x64)</div>
+              <h3>Ứng dụng Windows PC</h3>
+              <p>
+                Hoạt động độc lập trên máy tính với trình phát mượt mà, phím tắt bàn phím, tùy biến toàn bộ
+                Liquid Glass và tự kiểm tra cập nhật mới.
+              </p>
+            </div>
+            <div class="download-actions">
+              <a
+                href="https://github.com/Izzy1504/aurora-music-releases/releases/download/desktop-latest/Aurora-Music-Setup.exe"
+                class="btn-primary"
+              >
+                Tải bản cài đặt (Setup.exe)
+              </a>
+              <a
+                href="https://github.com/Izzy1504/aurora-music-releases/releases/download/desktop-latest/Aurora-Music-Portable.exe"
+                class="btn-secondary"
+              >
+                Tải bản chạy ngay (Portable)
+              </a>
+            </div>
+          </article>
+
+          <article class="download-card">
+            <div>
+              <div class="download-platform">iOS Safari · macOS · Mọi trình duyệt</div>
+              <h3>Web &amp; iOS PWA</h3>
+              <p>
+                Không cần cài đặt từ cửa hàng ứng dụng. Mở trực tiếp trên trình duyệt hoặc thêm ra Màn hình
+                chính trên iPhone / iPad để dùng toàn màn hình như ứng dụng gốc.
+              </p>
+            </div>
+            <div class="download-actions">
+              <a href="https://app.auramuis.io.vn" class="btn-primary">
+                Mở app.auramuis.io.vn
+              </a>
+              <a href="#install" class="btn-secondary">
+                Hướng dẫn cài trên iPhone
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE INSTALL GUIDE -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Bắt đầu trong 30 giây</p>
+          <h2 class="section-title">Hướng dẫn cài đặt nhanh theo từng thiết bị.</h2>
+        </div>
+
+        <div class="segmented-bar" role="tablist" aria-label="Chọn hệ điều hành cài đặt">
+          <button type="button" class="seg-btn" role="tab" aria-selected="true" data-tab="android">
+            Android
+          </button>
+          <button type="button" class="seg-btn" role="tab" aria-selected="false" data-tab="ios">
+            iPhone / iPad
+          </button>
+          <button type="button" class="seg-btn" role="tab" aria-selected="false" data-tab="windows">
+            Windows PC
+          </button>
+        </div>
+
+        <div id="panel-android" class="steps-grid" role="tabpanel">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <h4>Tải tệp aurora-music.apk</h4>
+            <p>Nhấn nút tải Android APK ở phía trên để lấy bản mới nhất trực tiếp từ kho phát hành chính thức.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <h4>Cài đặt ứng dụng</h4>
+            <p>Mở tệp vừa tải và cho phép cài đặt từ nguồn trình duyệt nếu thiết bị yêu cầu xác nhận lần đầu.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <h4>Tự động cập nhật về sau</h4>
+            <p>Mọi bản nâng cấp giao diện OTA lẫn bản APK mới đều được thông báo và cập nhật ngay trong ứng dụng.</p>
+          </div>
+        </div>
+
+        <div id="panel-ios" class="steps-grid hidden" role="tabpanel">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <h4>Mở bằng trình duyệt Safari</h4>
+            <p>Truy cập app.auramuis.io.vn bằng Safari trên iPhone hoặc iPad để kích hoạt chuẩn PWA.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <h4>Thêm vào Màn hình chính</h4>
+            <p>Nhấn biểu tượng Chia sẻ ở thanh dưới cùng rồi chọn Thêm vào Màn hình chính (Add to Home Screen).</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <h4>Trải nghiệm toàn màn hình</h4>
+            <p>Mở biểu tượng Aurora Music vừa tạo để thưởng thức đầy đủ hiệu ứng Liquid Glass và Wrap-Up 3D.</p>
+          </div>
+        </div>
+
+        <div id="panel-windows" class="steps-grid hidden" role="tabpanel">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <h4>Chọn Setup hoặc Portable</h4>
+            <p>Dùng Setup.exe để cài đặt hoàn chỉnh kèm tự cập nhật, hoặc Portable.exe để chạy ngay không cần cài.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <h4>Đăng nhập đồng bộ</h4>
+            <p>Đăng nhập tài khoản Aurora để tự động tải lại lịch sử nghe, album yêu thích và cài đặt giao diện.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <h4>Tận hưởng màn hình lớn</h4>
+            <p>Trải nghiệm Karaoke toàn màn hình, phòng nghe chung cùng bạn bè và xuất thẻ Wrap-Up 1080p.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© Aurora Music · Trình phát nhạc đa nền tảng</span>
+      <div class="footer-links">
+        <a href="https://app.auramuis.io.vn">Mở Web App</a>
+        <a href="https://github.com/Izzy1504/aurora-music-releases/releases">Bản phát hành</a>
+        <a href="#top">Lên đầu trang</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Interactive Setup Guide Tabs
+    (function initInstallTabs() {
+      var tabs = document.querySelectorAll('.seg-btn[data-tab]');
+      var panels = {
+        android: document.getElementById('panel-android'),
+        ios: document.getElementById('panel-ios'),
+        windows: document.getElementById('panel-windows')
+      };
+      tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-tab');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', t === btn ? 'true' : 'false');
+          });
+          Object.keys(panels).forEach(function (k) {
+            if (!panels[k]) return;
+            if (k === key) panels[k].classList.remove('hidden');
+            else panels[k].classList.add('hidden');
+          });
+        });
+      });
+    })();
+
+    // 2. Interactive Live Luminous Aurora Dust Wrap-Up Demo Canvas
+    (function initAuroraDemo() {
+      var canvas = document.getElementById('auroraDemoCanvas');
+      var triggerBtn = document.getElementById('triggerDisintegrateBtn');
+      var statusEl = document.getElementById('demoSlideStatus');
+      if (!canvas || !triggerBtn) return;
+      var ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      var slides = [
+        {
+          kicker: 'AURORA WRAP-UP · TỔNG QUAN',
+          metric: '2.480 phút',
+          title: 'Đắm chìm cùng giai điệu mỗi ngày',
+          detail: '194 ca khúc · 52 nghệ sĩ · Chuỗi 21 ngày liên tiếp',
+          accent: '#38bdf8',
+          secondary: '#a78bfa',
+          label: 'Thẻ 1 / 3 · Tổng thời gian nghe'
+        },
+        {
+          kicker: 'AURORA WRAP-UP · BÀI HÁT #1',
+          metric: '94 lượt phát',
+          title: 'Ca khúc bạn bật lại nhiều nhất năm',
+          detail: 'Điệp khúc quen thuộc vang lên ngay khi mở thẻ 3D',
+          accent: '#fb7185',
+          secondary: '#f59e0b',
+          label: 'Thẻ 2 / 3 · Ca khúc gắn bó nhất'
+        },
+        {
+          kicker: 'AURORA WRAP-UP · CÁ TÍNH ÂM NHẠC',
+          metric: 'Cực Quang Đêm',
+          title: 'Người giữ nhịp cho những đêm yên tĩnh',
+          detail: 'Khung giờ vàng 22:00 – 01:30 · Xuất PNG 9:16, 4:5, 1:1',
+          accent: '#34d399',
+          secondary: '#38bdf8',
+          label: 'Thẻ 3 / 3 · Cá tính & chia sẻ Story'
+        }
+      ];
+
+      var currentIdx = 0;
+      var animating = false;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function sizeCanvas() {
+        var rect = canvas.getBoundingClientRect();
+        var w = Math.max(280, Math.round(rect.width));
+        var h = Math.max(300, Math.round(rect.height));
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+        return { w: w, h: h };
+      }
+
+      function drawCardTo(targetCtx, w, h, slide) {
+        targetCtx.clearRect(0, 0, w, h);
+
+        var bg = targetCtx.createLinearGradient(0, 0, w, h);
+        bg.addColorStop(0, '#101b33');
+        bg.addColorStop(1, '#091020');
+        targetCtx.fillStyle = bg;
+        targetCtx.fillRect(0, 0, w, h);
+
+        var g1 = targetCtx.createRadialGradient(w * 0.86, h * 0.14, 0, w * 0.86, h * 0.14, w * 0.56);
+        g1.addColorStop(0, slide.accent + '44');
+        g1.addColorStop(1, 'rgba(0,0,0,0)');
+        targetCtx.fillStyle = g1;
+        targetCtx.fillRect(0, 0, w, h);
+
+        var g2 = targetCtx.createRadialGradient(w * 0.16, h * 0.88, 0, w * 0.16, h * 0.88, w * 0.52);
+        g2.addColorStop(0, slide.secondary + '3a');
+        g2.addColorStop(1, 'rgba(0,0,0,0)');
+        targetCtx.fillStyle = g2;
+        targetCtx.fillRect(0, 0, w, h);
+
+        // Clean typographic card layout
+        var pad = Math.max(22, Math.round(w * 0.07));
+        targetCtx.fillStyle = slide.accent;
+        targetCtx.font = '700 12px "Plus Jakarta Sans", sans-serif';
+        targetCtx.fillText(slide.kicker, pad, pad + 18);
+
+        targetCtx.fillStyle = '#ffffff';
+        targetCtx.font = '800 ' + (w < 360 ? 32 : 40) + 'px "Plus Jakarta Sans", sans-serif';
+        targetCtx.fillText(slide.metric, pad, pad + 82);
+
+        targetCtx.fillStyle = '#e2e8f0';
+        targetCtx.font = '700 18px "Plus Jakarta Sans", sans-serif';
+        targetCtx.fillText(slide.title, pad, pad + 124, w - pad * 2);
+
+        targetCtx.fillStyle = '#94a3b8';
+        targetCtx.font = '500 13.5px "Plus Jakarta Sans", sans-serif';
+        targetCtx.fillText(slide.detail, pad, pad + 154, w - pad * 2);
+
+        // Subtle waveform bars
+        var barY = h - 86;
+        var barCount = 26;
+        var gap = 5;
+        var barW = Math.max(4, Math.floor((w - pad * 2 - gap * (barCount - 1)) / barCount));
+        for (var i = 0; i < barCount; i++) {
+          var amp = 10 + Math.abs(Math.sin(i * 0.58 + currentIdx * 1.4)) * 28;
+          targetCtx.fillStyle = i % 3 === 0 ? slide.accent + 'cc' : 'rgba(226,232,240,0.22)';
+          targetCtx.fillRect(pad + i * (barW + gap), barY + (36 - amp), barW, amp);
+        }
+
+        // Bottom hairline + Aurora branding
+        targetCtx.fillStyle = 'rgba(255,255,255,0.12)';
+        targetCtx.fillRect(pad, h - 38, w - pad * 2, 1);
+        targetCtx.fillStyle = '#f8fafc';
+        targetCtx.font = '800 12px "Plus Jakarta Sans", sans-serif';
+        targetCtx.fillText('AURORA MUSIC', pad, h - 18);
+        targetCtx.fillStyle = 'rgba(186,230,253,0.85)';
+        targetCtx.textAlign = 'right';
+        targetCtx.font = '600 11px "JetBrains Mono", monospace';
+        targetCtx.fillText('aurora-music-releases/intro', w - pad, h - 18);
+        targetCtx.textAlign = 'left';
+      }
+
+      function renderStatic() {
+        var dim = sizeCanvas();
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        drawCardTo(ctx, dim.w, dim.h, slides[currentIdx]);
+        if (statusEl) statusEl.textContent = slides[currentIdx].label;
+      }
+
+      function runDisintegration() {
+        if (animating) return;
+        var nextIdx = (currentIdx + 1) % slides.length;
+        if (reducedMotion) {
+          currentIdx = nextIdx;
+          renderStatic();
+          return;
+        }
+
+        animating = true;
+        var dim = sizeCanvas();
+        var w = dim.w;
+        var h = dim.h;
+
+        // Snapshot current slide offscreen
+        var snap = document.createElement('canvas');
+        snap.width = w;
+        snap.height = h;
+        var sCtx = snap.getContext('2d');
+        drawCardTo(sCtx, w, h, slides[currentIdx]);
+        var imgData = sCtx.getImageData(0, 0, w, h).data;
+
+        // Next slide offscreen
+        var nextSnap = document.createElement('canvas');
+        nextSnap.width = w;
+        nextSnap.height = h;
+        var nCtx = nextSnap.getContext('2d');
+        drawCardTo(nCtx, w, h, slides[nextIdx]);
+
+        // Sample diagonal luminous aurora dust particles (threshold = diagonal * 0.75 + noise * 0.25)
+        var step = 4;
+        var particles = [];
+        for (var y = 0; y < h; y += step) {
+          var ny = y / h;
+          for (var x = 0; x < w; x += step) {
+            var idx = (y * w + x) * 4;
+            if (imgData[idx + 3] < 40) continue;
+            var nx = x / w;
+            var hVal = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453;
+            var noise = hVal - Math.floor(hVal);
+            var diagonal = (nx + ny) * 0.5;
+            var threshold = (diagonal * 0.75 + noise * 0.25) * 0.58;
+            particles.push({
+              x: x,
+              y: y,
+              r: imgData[idx],
+              g: imgData[idx + 1],
+              b: imgData[idx + 2],
+              threshold: threshold,
+              vx: 55 + noise * 95,
+              vy: -18 - (1 - ny) * 32 + (noise - 0.5) * 36,
+              phase: noise * 6.283,
+              sparkle: noise > 0.84
+            });
+          }
+        }
+
+        var duration = 1280;
+        var start = performance.now();
+
+        function frame(now) {
+          var p = Math.min(1, (now - start) / duration);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          ctx.clearRect(0, 0, w, h);
+
+          // Reveal next slide underneath smoothly after 38%
+          if (p > 0.34) {
+            ctx.save();
+            ctx.globalAlpha = Math.min(1, (p - 0.34) / 0.44);
+            ctx.drawImage(nextSnap, 0, 0, w, h);
+            ctx.restore();
+          }
+
+          // Render intact grains & drifting luminous aurora dust
+          for (var i = 0; i < particles.length; i++) {
+            var pt = particles[i];
+            if (p <= pt.threshold) {
+              ctx.fillStyle = 'rgb(' + pt.r + ',' + pt.g + ',' + pt.b + ')';
+              ctx.fillRect(pt.x, pt.y, step, step);
+            } else {
+              var local = (p - pt.threshold) / 0.42;
+              if (local >= 1) continue;
+              var drift = 1 - (1 - local) * (1 - local);
+              var px = pt.x + pt.vx * drift + Math.sin(local * 6 + pt.phase) * 6 * drift;
+              var py = pt.y + pt.vy * drift + Math.cos(local * 5 + pt.phase) * 4 * drift;
+              var alpha = Math.pow(1 - local, 1.35);
+              if (pt.sparkle) {
+                var tw = 0.55 + 0.45 * Math.sin(local * 18 + pt.phase);
+                ctx.fillStyle = 'rgba(224,242,254,' + (alpha * tw).toFixed(3) + ')';
+                ctx.fillRect(px, py, 2.8, 2.8);
+              } else {
+                var r = Math.min(255, pt.r + Math.round(70 * local));
+                var g = Math.min(255, pt.g + Math.round(95 * local));
+                var b = Math.min(255, pt.b + Math.round(125 * local));
+                ctx.fillStyle = 'rgba(' + r + ',' + g + ',' + b + ',' + alpha.toFixed(3) + ')';
+                ctx.fillRect(px, py, 2.2, 2.2);
+              }
+            }
+          }
+
+          if (p < 1) {
+            requestAnimationFrame(frame);
+          } else {
+            // Explicit canvas disposal
+            snap.width = 1;
+            snap.height = 1;
+            nextSnap.width = 1;
+            nextSnap.height = 1;
+            currentIdx = nextIdx;
+            animating = false;
+            renderStatic();
+          }
+        }
+
+        requestAnimationFrame(frame);
+      }
+
+      triggerBtn.addEventListener('click', runDisintegration);
+      window.addEventListener('resize', function () {
+        if (!animating) renderStatic();
+      });
+      renderStatic();
+    })();
+  </script>
+</body>
+</html>
